@@ -1,0 +1,7 @@
+*.ssmssln
+*.ssmssqlproj
+*.user
+*.suo
+.vs/
+Thumbs.db
+Desktop.ini
